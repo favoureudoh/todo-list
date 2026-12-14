@@ -38,7 +38,7 @@ A notebook-inspired todo app built with JavaScript to organize tasks, manage pro
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone [https://github.com/favoureudoh/todo-list.git](https://github.com/favoureudoh/todo-list.git)
 ```
 
 Navigate into the project:
