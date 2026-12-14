@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf6">
+    <title>Todo App</title>
+<script defer src="main.js"></script><link href="main.css" rel="stylesheet"></head>
+<body>
+    <header class="app-header">
+        <a class="brand" href="#" aria-label="Peach and Paper home">
+            <span class="brand-mark"></span>
+            <span>peach<span class="brand-light"> & paper</span></span>
+        </a>
+
+        <span class="header-note">A little space for everything.</span>
+    </header>
+
+    <main class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-heading">
+                <span class="eyebrow">YOUR SPACE</span>
+                <span class="count" id="project-count">0</span>
+            </div>
+
+            <ul id="project-list" class="project-list"></ul>
+
+            <div class="sidebar-divider"></div>
+
+            <form id="project-form" class="project-form">
+                <label for="project-name">A new little corner</label>
+
+                <input
+                    id="project-name"
+                    type="text"
+                    name="name"
+                    placeholder="Project name..."
+                    maxlength="60"
+                    required
+                >
+
+                <button class="secondary-button" type="submit">
+                    <span>＋</span> Create project
+                </button>
+            </form>
+
+            <div class="sidebar-note">
+                <span>✎</span>
+                <p>Make room for what matters.</p>
+            </div>
+        </aside>
+
+        <section class="workspace">
+            <div class="workspace-top">
+                <div>
+                    <span class="eyebrow">YOUR NOTEBOOK</span>
+                    <h1 id="current-project">My Tasks</h1>
+                    <p class="workspace-subtitle">
+                        One thing at a time. You've got this.
+                    </p>
+                </div>
+
+                <div class="task-counter">
+                    <span id="task-count">0</span>
+                    <span>tasks</span>
+                </div>
+            </div>
+
+            <div class="toolbar">
+                <span class="toolbar-label">Showing</span>
+
+                <select id="todo-filter" aria-label="Filter tasks">
+                    <option value="all">Everything</option>
+                    <option value="active">Still to do</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <div id="todo-list" class="todo-list"></div>
+
+            <section class="quick-add">
+                <div class="quick-add-heading">
+                    <span class="eyebrow">ADD TO YOUR LIST</span>
+                    <span class="small-flower">✿</span>
+                </div>
+
+                <form id="todo-form">
+                    <input
+                        type="text"
+                        name="title"
+                        placeholder="What's on your mind?"
+                        maxlength="120"
+                        required
+                    >
+
+                    <textarea
+                        name="description"
+                        placeholder="A few details, if you like..."
+                        rows="2"
+                    ></textarea>
+
+                    <div class="form-row">
+                        <label>
+                            <span>Due date</span>
+                            <input type="date" name="dueDate">
+                        </label>
+
+                        <label>
+                            <span>Priority</span>
+                            <select name="priority">
+                                <option value="low">Low</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Project</span>
+                            <select id="todo-project" name="projectId" required></select>
+                        </label>
+                    </div>
+
+                    <button class="primary-button" type="submit">
+                        <span>＋</span> Add to notebook
+                    </button>
+                </form>
+            </section>
+
+            <p id="message" class="status-message" aria-live="polite"></p>
+
+            <footer class="workspace-footer">
+                <span>✳</span> A softer way to get things done.
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
